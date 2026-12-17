@@ -1,9 +1,6 @@
-<!-- Para José: crea el repo público AetherKernel/.github y pega este archivo como profile/README.md.
-     Se publica al hacer commit: revísalo antes. Borra este comentario al pegarlo. -->
-
 # AETHER Kernel
 
-**Civic and health tech, built in Lima, Peru.** We are Kiara, Alexis and José, building
+**Civic and health tech, built in Lima, Peru.** We are Kiara, Alexis, Joshua and José, building
 digital products for problems close to home: neighborhood safety and health care at home. We build in public and
 only talk about what already works.
 
@@ -15,6 +12,15 @@ only talk about what already works.
 | [**LabLens**](https://github.com/AetherKernel/LabLens) | Medical document scanner: take a photo with your phone and get the document straightened and flat | In development |
 
 **How we build:** demo data before real data · AI helps, but never makes the safety-critical call · small, honest updates.
+
+## The team
+
+| | Known as | |
+|---|---|---|
+| **José** | *The one who ships*: turns ideas into prototypes you can open | [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-abraham-flores-mungu%C3%ADa) |
+| **Kiara** | *The brand eye*: picked SIGNO's logo and tells the story behind each demo | [LinkedIn](https://www.linkedin.com/in/kiara-vicente-robles-517473271/) |
+| **Alexis** | *The data digger*: went through NASA satellite data for SIGNO | [LinkedIn](https://www.linkedin.com/in/jhair-alexis-chapilliquen-ruiz-582513281/) |
+| **Joshua** | *The new kernel*: just joined, first commits on the way | [LinkedIn](https://www.linkedin.com/in/joshuazacariasbelleza/) |
 
 ---
 
