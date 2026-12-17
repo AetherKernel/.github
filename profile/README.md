@@ -17,10 +17,18 @@ only talk about what already works.
 
 | | Known as | |
 |---|---|---|
-| **José** | *The one who ships*: turns ideas into prototypes you can open | [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-abraham-flores-mungu%C3%ADa) |
-| **Kiara** | *The brand eye*: picked SIGNO's logo and tells the story behind each demo | [LinkedIn](https://www.linkedin.com/in/kiara-vicente-robles-517473271/) |
-| **Alexis** | *The data digger*: went through NASA satellite data for SIGNO | [LinkedIn](https://www.linkedin.com/in/jhair-alexis-chapilliquen-ruiz-582513281/) |
-| **Joshua** | *The new kernel*: just joined, first commits on the way | [LinkedIn](https://www.linkedin.com/in/joshuazacariasbelleza/) |
+| **José** | *The one who ships* | [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-abraham-flores-mungu%C3%ADa) |
+| **Kiara** | *The brand eye* | [LinkedIn](https://www.linkedin.com/in/kiara-vicente-robles-517473271/) |
+| **Claude** | *The rubber duck that talks back* | [Claude Code](https://claude.com/claude-code) |
+| **Alexis** | *The data digger* | [LinkedIn](https://www.linkedin.com/in/jhair-alexis-chapilliquen-ruiz-582513281/) |
+| **Joshua** | *The new kernel* | [LinkedIn](https://www.linkedin.com/in/joshuazacariasbelleza/) |
+
+```text
+   __
+ <(o )___     $ claude --alias "the rubber duck that talks back"
+  ( ._> /     > reads the docs, drafts the code, asks "are you sure?"
+   `---'      > never merges alone, never makes the safety call
+```
 
 ---
 
